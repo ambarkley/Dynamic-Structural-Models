@@ -64,7 +64,10 @@ main { padding: 42px 0 58px; }
   font-weight: 500;
 }
 .materials-status { margin: 6px 0 0; color: var(--muted); font-size: .88rem; }
-.language-note { max-width: 410px; margin-bottom: 0; color: var(--muted); font-size: .94rem; }
+.setup-link { margin: 8px 0 0; font-size: .9rem; }
+.setup-link a { font-weight: 700; }
+.language-details { max-width: 410px; }
+.language-note { margin-bottom: 0; color: var(--muted); font-size: .94rem; }
 .session-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .session-card { display: flex; flex-direction: column; min-height: 260px; padding: 24px; scroll-margin-top: 20px; border: 1px solid var(--line); }
 .session-card:target { border-color: var(--accent); }
